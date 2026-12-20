@@ -1,0 +1,13 @@
+{
+  "name": "vasl-wizard",
+  "version": "1.0.0",
+  "description": "Standalone cross-platform interactive CLI installer & updater for Vasl Panel on Cloudflare Workers and Pages",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/wizard-scripts.test.mjs"
+  }
+}

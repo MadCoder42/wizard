@@ -1,0 +1,5 @@
+# Preserve Unix LF line endings for shell scripts so Windows checkouts never break shebangs
+*.sh text eol=lf
+
+# Keep Windows CRLF line endings for PowerShell scripts
+*.ps1 text eol=crlf
